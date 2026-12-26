@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "295708811637",
+    "project_id": "cv-vidio",
+    "storage_bucket": "cv-vidio.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295708811637:android:e0b902db90d89c1b76f33c",
+        "android_client_info": {
+          "package_name": "com.example.cctv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYWqMgxW6az049lQ9OYEQ3ha3aqFW8uqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
